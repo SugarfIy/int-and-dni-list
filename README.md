@@ -1,1 +1,59 @@
-# int-and-dni-list
+# if you wanna int,
+just ask to be friends! you dont have to be shy, i will respond as possible, i might be offtab or working, doing stuff, busy. 
+
+- its alright if you wanna be friends, but you must read my dni list! i wrote it right in this readme
+ 
+- if you know about my dni list/ readed it, you can feel free to int.
+
+## DNI LIST
+
+- Dni com shippers, pro and dark shippers and problematic people?? (pls stay away from me)
+
+- Dni ex friends
+
+- Dni if you copy skins + take inspo without perms from anyone else!
+
+
+## INT + CXH PLS!!
+
+- yuri from any fandom
+
+- jellyfly, frilledsugar ( frilled jellyfish cookie sugarfly cookie)
+
+- Gambleghost, gamblingsouls, slowgachapon,unvisiblegachapon, slowlyrich, bluecoin (gigi x connie)
+
+- + or any other ships made by me!!
+
+## 
+
+## INT IF YOU LIKE..
+
+
+- shellghost (shelly x connie)
+
+- bubblyscared, spookbubble (poppy x connie)
+
+- cleanpaintwrapper (tisha x brusha x scraps)
+
+- teaflower (teagan x dandy)
+
+- vuzi (v x uzi)
+
+- brushyhauntedgachaponshell (brusha x connie x gigi x shelly)
+
+- berryvision, digitalberry (sprout x vee)
+
+- 1xpizzas ( 1x4 x elliot )
+
+- azuretime (azure x two time)
+
+- doublezipper (azure x 1x4)
+
+- azuretrapped (azure x itrapped)
+
+- twicepizzagambling (two time x elliot x chance)
+
+- olice (oliver x alice)
+
+
+![1000007411](https://github.com/user-attachments/assets/e749dfda-9728-4bf4-a1b5-16ca49d115e4)
